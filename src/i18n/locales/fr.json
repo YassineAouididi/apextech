@@ -1,0 +1,198 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "contact": "Contact",
+    "getStarted": "Commencer"
+  },
+  "hero": {
+    "title": "Transformez votre entreprise avec des solutions IT modernes",
+    "description": "Nous proposons des solutions technologiques de pointe qui stimulent l'innovation, l'efficacité et la croissance des entreprises du monde entier.",
+    "contactUs": "Contactez-nous",
+    "exploreServices": "Explorer les services",
+    "digitalInnovation": "Innovation numérique"
+  },
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Solutions IT complètes adaptées aux besoins de votre entreprise",
+    "storageLogistics": {
+      "title": "Stockage et Logistique",
+      "description": "Solutions complètes de stockage d'actifs IT, de gestion des stocks et de logistique pour une gestion fluide du cycle de vie du matériel."
+    },
+    "hardwareBreakfix": {
+      "title": "Réparation Matériel",
+      "description": "Services experts de réparation matérielle sur site et à distance avec des temps de réponse rapides pour minimiser les temps d'arrêt."
+    },
+    "eucSupport": {
+      "title": "Support EUC",
+      "description": "Support complet de l'informatique utilisateur final incluant la gestion des ordinateurs de bureau, portables et périphériques."
+    },
+    "networkSupport": {
+      "title": "Support Réseau",
+      "description": "Surveillance, maintenance et dépannage réseau 24h/24 pour assurer une connectivité et des performances optimales."
+    },
+    "globalIctSupport": {
+      "title": "Support ICT Mondial",
+      "description": "Support d'infrastructure IT mondial avec une expertise locale et des normes internationales pour les opérations multinationales."
+    },
+    "dataCenterSupport": {
+      "title": "Support Data Center",
+      "description": "Gestion complète des centres de données incluant la maintenance des serveurs, les systèmes de refroidissement et l'optimisation de l'infrastructure."
+    },
+    "itProcurement": {
+      "title": "Approvisionnement IT",
+      "description": "Sourcing stratégique et approvisionnement en matériel, logiciels et services IT à des prix compétitifs."
+    },
+    "itEquipment": {
+      "title": "Équipement IT",
+      "description": "Fourniture d'équipements IT de qualité entreprise incluant serveurs, postes de travail, équipements réseau et accessoires."
+    }
+  },
+  "whyChooseUs": {
+    "title": "Pourquoi choisir ApexTech ?",
+    "subtitle": "Nous nous engageons à offrir l'excellence",
+    "expertTeam": {
+      "title": "Équipe d'experts",
+      "description": "Professionnels hautement qualifiés avec des années d'expérience dans l'industrie"
+    },
+    "trackRecord": {
+      "title": "Historique prouvé",
+      "description": "Plus de 500 projets livrés avec succès pour des clients mondiaux"
+    },
+    "agile": {
+      "title": "Méthodologie Agile",
+      "description": "Approche flexible garantissant une livraison plus rapide et des résultats de qualité"
+    },
+    "support": {
+      "title": "Support 24/7",
+      "description": "Assistance 24h/24 pour maintenir vos systèmes en bon fonctionnement"
+    }
+  },
+  "technologies": {
+    "title": "Technologies que nous utilisons",
+    "subtitle": "Utilisation des derniers outils et frameworks"
+  },
+  "testimonials": {
+    "title": "Témoignages clients",
+    "subtitle": "Écoutez nos clients satisfaits"
+  },
+  "cta": {
+    "title": "Prêt à transformer votre entreprise ?",
+    "description": "Discutons de la façon dont ApexTech peut vous aider à atteindre vos objectifs numériques.",
+    "button": "Commencez aujourd'hui"
+  },
+  "footer": {
+    "tagline": "Proposer des solutions IT de pointe pour transformer votre entreprise.",
+    "quickLinks": "Liens rapides",
+    "aboutUs": "À propos de nous",
+    "servicesTitle": "Services",
+    "storageLogistics": "Stockage & Logistique",
+    "hardwareBreakfix": "Réparation Matériel",
+    "networkSupport": "Support Réseau",
+    "dataCenterSupport": "Support Data Center",
+    "contactTitle": "Contact",
+    "copyright": "© {{year}} ApexTech. Tous droits réservés."
+  },
+  "about": {
+    "title": "À propos de ApexTech",
+    "heroDescription": "Construisant des solutions IT innovantes depuis 2015, nous avons aidé des centaines d'entreprises à réaliser leur transformation numérique.",
+    "mission": {
+      "title": "Mission",
+      "description": "Autonomiser les entreprises avec des solutions IT innovantes qui stimulent l'efficacité, la croissance et le succès durable."
+    },
+    "vision": {
+      "title": "Vision",
+      "description": "Être le partenaire technologique de confiance pour les organisations du monde entier, favorisant l'innovation et l'excellence numérique."
+    },
+    "values": {
+      "title": "Valeurs",
+      "description": "Excellence, intégrité, innovation, collaboration et solutions centrées sur le client dans tout ce que nous faisons."
+    },
+    "teamTitle": "Notre équipe",
+    "teamSubtitle": "Des professionnels talentueux dédiés à votre succès",
+    "stats": {
+      "projects": "Projets livrés",
+      "clients": "Clients satisfaits",
+      "team": "Membres de l'équipe",
+      "experience": "Années d'expérience"
+    },
+    "team": {
+      "johnSmith": "John Smith",
+      "lisaWang": "Lisa Wang",
+      "davidBrown": "David Brown",
+      "mariaGarcia": "Maria Garcia",
+      "ceoFounder": "PDG & Fondateur",
+      "cto": "Directeur Technique",
+      "leadDev": "Développeur Principal",
+      "projectManager": "Chef de Projet"
+    }
+  },
+  "servicesPage": {
+    "title": "Nos Services",
+    "subtitle": "Solutions IT complètes adaptées pour répondre aux besoins uniques de votre entreprise et stimuler une croissance durable.",
+    "storageLogistics": {
+      "title": "Stockage et Logistique",
+      "description": "Solutions complètes de stockage d'actifs IT, de gestion des stocks et de logistique. Nous gérons l'entreposage, le suivi et la livraison de vos actifs IT avec précision.",
+      "features": ["Suivi des actifs", "Entreposage sécurisé", "Livraison juste-à-temps"]
+    },
+    "hardwareBreakfix": {
+      "title": "Réparation Matériel",
+      "description": "Services experts de réparation matérielle sur site et à distance. Nos techniciens certifiés offrent une réponse rapide pour minimiser les perturbations.",
+      "features": ["Réparations sur site", "Réponse le jour même", "Techniciens certifiés"]
+    },
+    "eucSupport": {
+      "title": "Support EUC",
+      "description": "Support complet de l'informatique utilisateur final pour les ordinateurs de bureau, portables et périphériques. Nous assurons la productivité de votre personnel.",
+      "features": ["Gestion des postes", "Support à distance", "Déploiement logiciel"]
+    },
+    "networkSupport": {
+      "title": "Support Réseau",
+      "description": "Surveillance, maintenance et dépannage réseau 24h/24. Nous assurons une connectivité et des performances optimales pour votre infrastructure.",
+      "features": ["Surveillance 24/7", "Maintenance proactive", "Optimisation des performances"]
+    },
+    "globalIctSupport": {
+      "title": "Support ICT Mondial",
+      "description": "Support d'infrastructure IT mondial avec une expertise locale. Nous offrons une qualité de service constante sur tous vos sites internationaux.",
+      "features": ["Support multilingue", "Expertise locale", "Normes mondiales"]
+    },
+    "dataCenterSupport": {
+      "title": "Support Data Center",
+      "description": "Gestion complète des centres de données incluant la maintenance des serveurs, les systèmes de refroidissement, la gestion de l'énergie et l'optimisation de l'infrastructure.",
+      "features": ["Maintenance serveurs", "Surveillance environnementale", "Planification de capacité"]
+    },
+    "itProcurement": {
+      "title": "Approvisionnement IT",
+      "description": "Sourcing stratégique et approvisionnement en matériel, logiciels et services IT. Nous exploitons nos partenariats pour vous offrir le meilleur rapport qualité-prix.",
+      "features": ["Gestion des fournisseurs", "Optimisation des coûts", "Gestion des licences"]
+    },
+    "itEquipment": {
+      "title": "Équipement IT",
+      "description": "Fourniture d'équipements IT de qualité entreprise incluant serveurs, postes de travail, équipements réseau et accessoires des principaux fabricants.",
+      "features": ["Matériel entreprise", "Produits certifiés", "Support garantie"]
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Vous avez un projet en tête ? Discutons de la façon dont nous pouvons vous aider à transformer votre entreprise.",
+    "email": "Email",
+    "phone": "Téléphone",
+    "location": "Emplacement",
+    "form": {
+      "name": "Nom",
+      "namePlaceholder": "Votre nom",
+      "email": "Email",
+      "emailPlaceholder": "votre@email.com",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+1 (555) 123-4567",
+      "message": "Message",
+      "messagePlaceholder": "Parlez-nous de votre projet...",
+      "submit": "Envoyer le message",
+      "success": "Merci ! Nous vous répondrons bientôt."
+    },
+    "visitUs": "Visitez-nous",
+    "mapPlaceholder": "Espace réservé pour l'intégration de la carte",
+    "mapNote": "(Intégration avec Google Maps ou Mapbox)"
+  }
+}
+

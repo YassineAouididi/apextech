@@ -1,0 +1,198 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": "Transform Your Business with Modern IT Solutions",
+    "description": "We deliver cutting-edge technology solutions that drive innovation, efficiency, and growth for enterprises worldwide.",
+    "contactUs": "Contact Us",
+    "exploreServices": "Explore Services",
+    "digitalInnovation": "Digital Innovation"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive IT solutions tailored to your business needs",
+    "storageLogistics": {
+      "title": "Storage and Logistics",
+      "description": "End-to-end IT asset storage, inventory management, and logistics solutions for seamless hardware lifecycle management."
+    },
+    "hardwareBreakfix": {
+      "title": "Hardware Breakfix",
+      "description": "Expert on-site and remote hardware repair services with rapid response times to minimize downtime."
+    },
+    "eucSupport": {
+      "title": "EUC Support",
+      "description": "Comprehensive End User Computing support including desktop, laptop, and peripheral device management."
+    },
+    "networkSupport": {
+      "title": "Network Support",
+      "description": "24/7 network monitoring, maintenance, and troubleshooting to ensure optimal connectivity and performance."
+    },
+    "globalIctSupport": {
+      "title": "Global ICT Support",
+      "description": "Worldwide IT infrastructure support with local expertise and global standards for multinational operations."
+    },
+    "dataCenterSupport": {
+      "title": "Data Center Support",
+      "description": "Complete data center management including server maintenance, cooling systems, and infrastructure optimization."
+    },
+    "itProcurement": {
+      "title": "IT Procurement",
+      "description": "Strategic sourcing and procurement of IT hardware, software, and services at competitive prices."
+    },
+    "itEquipment": {
+      "title": "IT Equipment",
+      "description": "Supply of enterprise-grade IT equipment including servers, workstations, networking gear, and accessories."
+    }
+  },
+  "whyChooseUs": {
+    "title": "Why Choose ApexTech?",
+    "subtitle": "We're committed to delivering excellence",
+    "expertTeam": {
+      "title": "Expert Team",
+      "description": "Highly skilled professionals with years of industry experience"
+    },
+    "trackRecord": {
+      "title": "Proven Track Record",
+      "description": "Successfully delivered 500+ projects for global clients"
+    },
+    "agile": {
+      "title": "Agile Methodology",
+      "description": "Flexible approach ensuring faster delivery and quality results"
+    },
+    "support": {
+      "title": "24/7 Support",
+      "description": "Round-the-clock assistance to keep your systems running smoothly"
+    }
+  },
+  "technologies": {
+    "title": "Technologies We Use",
+    "subtitle": "Leveraging the latest tools and frameworks"
+  },
+  "testimonials": {
+    "title": "Client Testimonials",
+    "subtitle": "Hear from our satisfied clients"
+  },
+  "cta": {
+    "title": "Ready to Transform Your Business?",
+    "description": "Let's discuss how ApexTech can help you achieve your digital goals.",
+    "button": "Get Started Today"
+  },
+  "footer": {
+    "tagline": "Delivering cutting-edge IT solutions to transform your business.",
+    "quickLinks": "Quick Links",
+    "aboutUs": "About Us",
+    "servicesTitle": "Services",
+    "storageLogistics": "Storage & Logistics",
+    "hardwareBreakfix": "Hardware Breakfix",
+    "networkSupport": "Network Support",
+    "dataCenterSupport": "Data Center Support",
+    "contactTitle": "Contact",
+    "copyright": "© {{year}} ApexTech. All rights reserved."
+  },
+  "about": {
+    "title": "About ApexTech",
+    "heroDescription": "Building innovative IT solutions since 2015, we've helped hundreds of businesses achieve digital transformation.",
+    "mission": {
+      "title": "Mission",
+      "description": "To empower businesses with innovative IT solutions that drive efficiency, growth, and sustainable success."
+    },
+    "vision": {
+      "title": "Vision",
+      "description": "To be the trusted technology partner for organizations worldwide, fostering innovation and digital excellence."
+    },
+    "values": {
+      "title": "Values",
+      "description": "Excellence, integrity, innovation, collaboration, and customer-centric solutions in everything we do."
+    },
+    "teamTitle": "Our Team",
+    "teamSubtitle": "Talented professionals dedicated to your success",
+    "stats": {
+      "projects": "Projects Delivered",
+      "clients": "Happy Clients",
+      "team": "Team Members",
+      "experience": "Years Experience"
+    },
+    "team": {
+      "johnSmith": "John Smith",
+      "lisaWang": "Lisa Wang",
+      "davidBrown": "David Brown",
+      "mariaGarcia": "Maria Garcia",
+      "ceoFounder": "CEO & Founder",
+      "cto": "CTO",
+      "leadDev": "Lead Developer",
+      "projectManager": "Project Manager"
+    }
+  },
+  "servicesPage": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive IT solutions tailored to meet your unique business needs and drive sustainable growth.",
+    "storageLogistics": {
+      "title": "Storage and Logistics",
+      "description": "End-to-end IT asset storage, inventory management, and logistics solutions. We handle warehousing, tracking, and delivery of your IT assets with precision.",
+      "features": ["Asset Tracking", "Secure Warehousing", "Just-in-Time Delivery"]
+    },
+    "hardwareBreakfix": {
+      "title": "Hardware Breakfix",
+      "description": "Expert on-site and remote hardware repair services. Our certified technicians provide rapid response to minimize business disruption.",
+      "features": ["On-site Repairs", "Same-day Response", "Certified Technicians"]
+    },
+    "eucSupport": {
+      "title": "EUC Support",
+      "description": "Comprehensive End User Computing support for desktops, laptops, and peripherals. We ensure your workforce stays productive with reliable IT.",
+      "features": ["Desktop Management", "Remote Support", "Software Deployment"]
+    },
+    "networkSupport": {
+      "title": "Network Support",
+      "description": "24/7 network monitoring, maintenance, and troubleshooting. We ensure optimal connectivity and performance for your infrastructure.",
+      "features": ["24/7 Monitoring", "Proactive Maintenance", "Performance Optimization"]
+    },
+    "globalIctSupport": {
+      "title": "Global ICT Support",
+      "description": "Worldwide IT infrastructure support with local expertise. We provide consistent service quality across all your global locations.",
+      "features": ["Multi-language Support", "Local Expertise", "Global Standards"]
+    },
+    "dataCenterSupport": {
+      "title": "Data Center Support",
+      "description": "Complete data center management including server maintenance, cooling systems, power management, and infrastructure optimization.",
+      "features": ["Server Maintenance", "Environmental Monitoring", "Capacity Planning"]
+    },
+    "itProcurement": {
+      "title": "IT Procurement",
+      "description": "Strategic sourcing and procurement of IT hardware, software, and services. We leverage our partnerships to get you the best value.",
+      "features": ["Vendor Management", "Cost Optimization", "License Management"]
+    },
+    "itEquipment": {
+      "title": "IT Equipment",
+      "description": "Supply of enterprise-grade IT equipment including servers, workstations, networking gear, and accessories from leading manufacturers.",
+      "features": ["Enterprise Hardware", "Certified Products", "Warranty Support"]
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind? Let's discuss how we can help transform your business.",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+1 (555) 123-4567",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project...",
+      "submit": "Send Message",
+      "success": "Thank you! We'll get back to you shortly."
+    },
+    "visitUs": "Visit Us",
+    "mapPlaceholder": "Map integration placeholder",
+    "mapNote": "(Integrate with Google Maps or Mapbox)"
+  }
+}
+
